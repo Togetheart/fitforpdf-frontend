@@ -102,6 +102,10 @@ export default function ForSaasPage() {
         painPoints={PAIN_POINTS}
         benefits={BENEFITS}
         ctaText="Try the API"
+        relatedArticles={[
+          { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+          { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
+        ]}
       />
     </>
   );
