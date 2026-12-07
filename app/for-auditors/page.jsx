@@ -102,6 +102,11 @@ export default function ForAuditorsPage() {
       painPoints={PAIN_POINTS}
       benefits={BENEFITS}
       ctaText="Try it free"
+      relatedArticles={[
+        { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+        { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
+        { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
+      ]}
     />
     </>
   );

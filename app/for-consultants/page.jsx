@@ -103,6 +103,8 @@ export default function ForConsultantsPage() {
       benefits={BENEFITS}
       ctaText="Try it free"
       relatedArticles={[
+        { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+        { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
         { label: 'Convert a World Bank GDP CSV into a clean PDF table', href: '/world-bank-gdp-csv-to-pdf' },
         { label: 'Wide-table PDF export', href: '/wide-table-pdf-export' },
       ]}

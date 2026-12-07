@@ -103,6 +103,8 @@ export default function ForFinancePage() {
         benefits={BENEFITS}
         ctaText="Try it free"
         relatedArticles={[
+          { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+          { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
           { label: 'Convertir une balance comptable (CSV DGFiP) en PDF', href: '/convertir-balance-comptable-csv-en-pdf' },
           { label: 'Convert IRS tax-stats (SOI) CSV to a printable PDF', href: '/irs-tax-stats-csv-to-pdf' },
           { label: 'Financial report spreadsheet to PDF', href: '/financial-report-spreadsheet-to-pdf' },
