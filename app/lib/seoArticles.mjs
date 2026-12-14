@@ -72,6 +72,8 @@ export const SEO_ARTICLES = [
       { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
       { label: 'Export audit Excel sheets to PDF, best practices', href: '/audit-report-excel-to-pdf-tips' },
       { label: 'Convert CSV to structured, readable PDF', href: '/csv-to-structured-pdf' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
+      { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
     ],
     cta: {
       title: 'Headers always in place, automatically.',
@@ -129,6 +131,7 @@ export const SEO_ARTICLES = [
       { label: 'Convert 30+ column Excel to PDF (keep all columns)', href: '/xlsx-to-pdf-keep-all-columns' },
       { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
       { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
+      { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
     ],
     cta: {
       title: 'Wide tables, readable PDFs.',
@@ -186,6 +189,7 @@ export const SEO_ARTICLES = [
       { label: 'How to export wide tables to PDF', href: '/wide-table-pdf-export' },
       { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
       { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
     ],
     cta: {
       title: 'Keep every column. No manual layout.',
@@ -242,6 +246,8 @@ export const SEO_ARTICLES = [
       { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
       { label: 'Wide table PDF export', href: '/wide-table-pdf-export' },
       { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
+      { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
     ],
     cta: {
       title: 'No more "too wide" warnings.',
@@ -298,7 +304,8 @@ export const SEO_ARTICLES = [
     related: [
       { label: 'CSV to structured, readable PDF', href: '/csv-to-structured-pdf' },
       { label: 'Wide table PDF export', href: '/wide-table-pdf-export' },
-      { label: 'XLSX to PDF keep all columns', href: '/xlsx-to-pdf-keep-all-columns' },
+      { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
     ],
     cta: {
       title: 'Large CSV → readable PDF in seconds.',
@@ -354,6 +361,7 @@ export const SEO_ARTICLES = [
       { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
       { label: 'Excel print area too wide PDF', href: '/excel-print-area-too-wide-pdf' },
       { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
+      { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
     ],
     cta: {
       title: 'Stop shrinking. Start sectioning.',
@@ -426,6 +434,7 @@ export const SEO_ARTICLES = [
       { label: 'Wide table PDF export', href: '/wide-table-pdf-export' },
       { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
       { label: 'Financial report spreadsheet to PDF', href: '/financial-report-spreadsheet-to-pdf' },
+      { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
     ],
     cta: {
       title: 'Send a CRM export your client can read.',
@@ -482,6 +491,8 @@ export const SEO_ARTICLES = [
       { label: 'FitForPDF for finance teams', href: '/for-finance' },
       { label: 'Audit report Excel to PDF, best practices', href: '/audit-report-excel-to-pdf-tips' },
       { label: 'Wide table PDF export', href: '/wide-table-pdf-export' },
+      { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+      { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
     ],
     cta: {
       title: 'Board-ready financial PDFs.',
@@ -538,6 +549,9 @@ export const SEO_ARTICLES = [
       { label: 'Wide table PDF export', href: '/wide-table-pdf-export' },
       { label: 'XLSX to PDF keep all columns', href: '/xlsx-to-pdf-keep-all-columns' },
       { label: 'Excel PDF page break control', href: '/pdf-export-excel-page-break-control' },
+      { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
+      { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
     ],
     cta: {
       title: 'Try a sectioned PDF for one table.',
@@ -610,6 +624,8 @@ export const SEO_ARTICLES = [
       { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
       { label: 'Excel multiple sheets to single PDF', href: '/excel-multiple-sheets-to-single-pdf' },
       { label: 'Keep Excel headers repeating on every PDF page', href: '/excel-to-pdf-keep-headers-repeat' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
+      { label: 'Excel PDF text too small, fix', href: '/excel-pdf-text-too-small-fix' },
     ],
     cta: {
       title: 'Page breaks that respect your data.',
@@ -658,6 +674,8 @@ export const SEO_ARTICLES = [
       { label: 'Convertir un gros CSV en PDF', href: '/convert-large-csv-to-pdf' },
       { label: 'Rapport financier (tableur) en PDF', href: '/financial-report-spreadsheet-to-pdf' },
       { label: 'Pour les équipes finance', href: '/for-finance' },
+      { label: 'Colonnes Excel tronquées dans le PDF, la solution', href: '/excel-to-pdf-columns-cut-off' },
+      { label: 'Texte trop petit dans le PDF Excel, la correction', href: '/excel-pdf-text-too-small-fix' },
     ],
     cta: {
       title: 'Convertissez votre balance maintenant',
@@ -713,6 +731,8 @@ export const SEO_ARTICLES = [
       { label: 'Wide-table PDF export', href: '/wide-table-pdf-export' },
       { label: 'Keep all columns: XLSX to PDF', href: '/xlsx-to-pdf-keep-all-columns' },
       { label: 'For auditors', href: '/for-auditors' },
+      { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
     ],
     cta: {
       title: 'Convert your tax-stats CSV',
@@ -768,6 +788,8 @@ export const SEO_ARTICLES = [
       { label: 'Wide-table PDF export', href: '/wide-table-pdf-export' },
       { label: 'Convert a large CSV to PDF', href: '/convert-large-csv-to-pdf' },
       { label: 'For consultants', href: '/for-consultants' },
+      { label: 'Fix cut-off columns in Excel PDF export', href: '/excel-to-pdf-columns-cut-off' },
+      { label: 'How to fit a large Excel sheet on one PDF page', href: '/fit-excel-sheet-on-one-page-pdf' },
     ],
     cta: {
       title: 'Convert your World Bank CSV',
